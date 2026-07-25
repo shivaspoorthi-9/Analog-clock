@@ -17,6 +17,9 @@ A responsive analog clock developed using HTML, CSS, and JavaScript. The clock d
 ## How to Run
 1. Download or clone the repository.
 2. Open `index.html` in your browser.
+   ## Screenshot
+
+![Analog Clock](clock.png)
 
 ## Future Enhancements
 - Dark mode
